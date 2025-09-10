@@ -1,0 +1,296 @@
+p {
+    border: 5px solid rgb(255, 144, 183);
+    color: black;
+    border-radius: 20px;
+    padding: 5px;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.a {
+    color: solid rgb(0, 0, 0);
+}
+body {
+    background-color: rgb(	255, 224, 235);
+}
+        .box > *{
+            
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+            font-size: 1.75rem;
+            height: 2rem;
+            margin:7px;
+            width: 5rem;
+        }
+
+        .box { 
+           
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            border: 5px solid rgb(255,64,131);
+            justify-content: center;
+            border-radius: 50px;
+            
+            
+        }
+
+* {
+            box-sizing: border-box;
+            color: rgb(254, 170, 184);
+        }
+        .intro {
+            border: 5px solid rgb(255,64,131);
+            font-size: 3.5rem;
+            text-align: center;
+            height: fit-content;
+            display:grid;
+            justify-content: center;
+            align-items: center;
+            color: black;
+            height: 400px;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            
+        }
+        .wrapper {
+            justify-content: center;
+            border-radius: 5px;
+            
+            display: grid;
+            margin-top: 25px;
+            margin-bottom: 100px;
+            position: relative;
+            grid-template-columns: repeat(6,1fr);
+            grid-template-rows: repeat(3, 1fr);
+            grid-template-areas: "one one intro intro two two"
+                                 "one one intro intro two two" 
+                                 "one one . . two two";
+            column-gap: 5px;
+            row-gap: 5px;
+        }
+        .wrapper > * div{
+            font-family: 'Comic Sans Serif', cursive;
+            border-radius: 50px;
+            margin: 5px;
+            padding-bottom: 1em;
+            color:black;
+            justify-content: center;
+            padding-left: 400px;
+        }
+        
+
+        .wrapper_two {
+            justify-content: center;
+            border-radius: 50px;
+
+            display: grid;
+            margin-top: 25px;
+            margin-bottom: 100px;
+            position: relative;
+            grid-template-columns: repeat(6,1fr);
+            grid-template-rows:  1fr 4fr;
+            grid-template-areas: "three three . . . ."
+                                 "four four four five five five";
+            column-gap: 5px;
+            row-gap: 5px;
+        }
+        .wrapper_two > div{
+            
+            border-radius: 50px;
+            margin: 5px;
+            padding-bottom: 1em;
+            color:black;
+            justify-content: center;
+        }
+
+        .wrapper_three {
+            justify-content: center;
+            border-radius: 5px;
+
+            display: grid;
+            margin-top: 25px;
+
+            position: relative;
+            grid-template-columns: 1 fr 2fr;
+            grid-template-rows:  0.5fr 3fr 3fr;
+            grid-template-areas: "ten ."
+                                 "six eight"
+                                 "nine seven";
+            column-gap: 5px;
+            row-gap: 5px;
+        }
+        .wrapper_three > div{
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            border-radius: 50px;
+            margin: 5px;
+            padding-bottom: 1em;
+            color:black;
+            justify-content: center;
+        }
+
+        .wrapper_four {
+            justify-content: center;
+            border-radius: 5px;
+
+            display: grid;
+            margin-top: 25px;
+            margin-bottom: 100px;
+            grid-template-columns: 1fr 1fr 5fr 5fr 1fr 1fr;
+            grid-template-rows:  1fr 1fr 1fr 5fr 1fr;
+            grid-template-areas: "eleven eleven . . . ."
+                                 ". . twelve twelve . ."
+                                 ". . thirteen thirteen . ."
+                                 ". . fourteen fourteen . ."
+                                 ". nineteen twentyone twenty twentytwo .";
+            column-gap: 5px;
+            row-gap: 5px;
+        }
+        .wrapper_four > div{
+                font-family: 'Comic Sans MS', cursive, sans-serif;
+            margin: 5px;
+            padding-bottom: 1em;
+            color:black;
+            justify-content: center;
+            border: 5px;
+            width: 30vw;
+            padding: 5px;
+            
+    
+        }
+
+        .wrapper_five {
+            justify-content: center;
+            border-radius: 5px;
+
+            display: grid;
+            margin-top: 25px;
+            position: relative;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows:  100px 1fr;
+            grid-template-areas: ". eighteen ."
+                                 "fifteen sixteen seventeen";
+            column-gap: 5px;
+            row-gap: 5px;
+        }
+        .wrapper_five > div{
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            margin: 5px;
+
+            color:black;
+            justify-content: center;
+            border: 5px;
+            width: 85%;
+            margin: 5px;
+            text-align: center;
+            height: 600px;
+        }
+
+
+       .img_one {
+            grid-area: one;
+        }
+        .intro {
+            grid-area: intro;
+            border-radius: 50px;
+        }
+        .img_two {
+            grid-area: two;
+        }
+        .hello_head {
+            grid-area: three;
+            font-size: 2rem;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        .img_three {
+            grid-area: four;
+            width: 4fr;
+            height: 4fr;
+            padding: 30px;
+            justify-content: center;
+        }
+        .little_about {
+            grid-area: five;
+            font-size: 2rem;
+            color: black;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+
+        }
+
+        .img_four {
+            grid-area: six;
+            height: 5rem;
+            width: 8rem;
+
+        }
+        .img_five {
+            grid-area: seven;
+            width: 100px;
+            height: 200px;
+        }
+        .about_one{
+            grid-area: eight;
+            font-size: 2rem;
+        }
+        .about_two {
+            grid-area: nine;
+            font-size: 2rem;
+        }
+        .little_me {
+            grid-area: ten;
+            font-size: 2rem;
+
+        }
+        .little_contact {
+            grid-area: eleven;
+            font-size: 2rem;
+        }
+        .name {
+            grid-area: twelve;
+                        border-color: solid rgb(255,64,131);
+            background-color: rgb(255,144,183);
+
+        }
+        .email {
+            grid-area: thirteen;
+                        border-color: solid rgb(255,64,131);
+            background-color: rgb(255,144,183);
+
+        }
+        .message {
+            grid-area: fourteen;
+                        border-color: solid rgb(255,64,131);
+            background-color: rgb(255,144,183);
+
+        }
+        .htm {
+            grid-area: fifteen;
+            width: 35%;
+            height: 70%;
+        }
+        .css {
+            grid-area: sixteen;
+            width: 35%;
+            height: 70%;
+        }
+        .js {
+            grid-area: seventeen;
+            width: 35%;
+            height: 70%;
+        }
+        .little_skills {
+            grid-area: eighteen;
+            font-size: 2rem;
+            text-align: center;
+        }
+        .email_icon {
+            grid-area: nineteen;
+        }
+        .phone_icon {
+            grid-area: twenty;
+        }
+        .my_email{
+            grid-area: twentyone;
+
+        }
+        .my_phone{
+            grid-area: twentytwo;
+      
+        }
